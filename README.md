@@ -8,7 +8,7 @@ Coding agents now make films (cinematic-skill, make-the-film, Remotion projects)
 
 Works with **Claude Code** and **Codex**.
 
-![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![Status: prototype](https://img.shields.io/badge/status-prototype-orange.svg) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![Needs: numpy + ffmpeg](https://img.shields.io/badge/needs-numpy%20%2B%20ffmpeg-green.svg)
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![Status: prototype](https://img.shields.io/badge/status-prototype-orange.svg) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![Needs: numpy + ffmpeg](https://img.shields.io/badge/needs-numpy%20%2B%20ffmpeg-green.svg) [![CI](https://github.com/Dodai0419/cue2sfx/actions/workflows/ci.yml/badge.svg)](https://github.com/Dodai0419/cue2sfx/actions/workflows/ci.yml)
 
 <img src="docs/demo-track.png" width="820" alt="Waveform of the demo track with a marker and label for each of the 20 cues">
 
