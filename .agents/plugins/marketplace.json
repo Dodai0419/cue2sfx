@@ -1,0 +1,13 @@
+{
+  "name": "cue2sfx",
+  "plugins": [
+    {
+      "name": "cue2sfx",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "category": "Coding"
+    }
+  ]
+}

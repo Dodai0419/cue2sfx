@@ -1,0 +1,27 @@
+{
+  "name": "cue2sfx",
+  "version": "0.1.0",
+  "description": "Render your video's whole sound-effects track from a cue list, with code alone, then prove every cue lands without listening.",
+  "author": {
+    "name": "Dodai0419"
+  },
+  "repository": "https://github.com/Dodai0419/cue2sfx",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "agent-skills",
+    "sound-effects",
+    "video",
+    "ffmpeg"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Cue2sfx",
+    "shortDescription": "Render your video's whole sound-effects track from a cue list, with code alone, then prove every cue lands without listening.",
+    "category": "Coding",
+    "defaultPrompt": [
+      "Render the sound-effects track for my video from this cue list and check every cue lands."
+    ]
+  }
+}

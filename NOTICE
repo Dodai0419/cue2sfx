@@ -1,0 +1,33 @@
+cue2sfx includes code from an MIT-licensed project and ideas from an Apache-2.0 project.
+
+1. Moh4696/cinematic-skill — https://github.com/Moh4696/cinematic-skill
+   Used: the 17 synthesised sounds, the stereo bed and the WAV render from skills/cinematic-film/scripts/build_sfx.py.
+   In cue2sfx.py, band_noise() and _iir() are rewritten with numpy (same samples); tests/reference_build_sfx.py is the
+   original file, unchanged, for the identity tests.
+
+   MIT License
+   
+   Copyright (c) 2026 exploraX
+   
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+   
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+   
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+2. JamesDimachkie/make-the-film — https://github.com/JamesDimachkie/make-the-film (Apache-2.0)
+   Used as ideas only, no text or code copied: the delivery checks for sound an agent cannot hear (decode check,
+   integrated loudness and true peak with ffmpeg ebur128, cue times compared with the picture's events, and the
+   note that an encoded file can peak higher than its source).
